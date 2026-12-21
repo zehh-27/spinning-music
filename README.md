@@ -1,37 +1,69 @@
 # 🎵 Spinning Music
 
-\<p align="center">
-&#x20; \<strong>Your music. One visualizer.\</strong>
-&#x20; \<br>
-&#x20; A universal music visualizer for Windows.
-\</p>
+<p align="center">
+  <strong>Your music. One visualizer.</strong>
+  <br>
+  A universal music visualizer for Windows.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows-blue?logo=windows&logoColor=white](https://img.shields.io/badge/Platform-Windows-blue?logo=windows\&logoColor=white)" alt="Windows">
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange)" alt="In Development">
-&#x20; \<img src="[https://img.shields.io/badge/License-TBD-lightgrey](https://img.shields.io/badge/License-TBD-lightgrey)" alt="License">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge" alt="Beta">
+  <img src="https://img.shields.io/badge/Version-0.2-blue?style=for-the-badge" alt="Version 0.2">
+</p>
 
 ---
+
+## ✨ About
 
 Spinning Music is a universal music visualizer for Windows, designed to bring your music to life, no matter where you listen to it.
 
 Whether you're listening through Spotify, YouTube Music, TIDAL, Lyra, or any other compatible Windows music player, Spinning Music brings your music together in one place.
 
-## ✨ Features
+## 💡 Why Spinning Music?
+
+It started with a simple problem: not knowing which song was playing.
+
+Imagine being at a party, cleaning your house, or watching a livestream and hearing a song you really like, but having no easy way to identify it.
+
+That little inconvenience inspired Spinning Music.
+
+A simple way to see what's playing, without having to open your music player every time.
+
+## 🚀 Features
 
 - 🎧 **Universal Compatibility** — Supports Spotify, YouTube Music, TIDAL, Lyra, and other compatible Windows music players.
 - 🔍 **Automatic Detection** — Automatically detects currently playing media.
 - 🖼️ **Album Artwork** — Displays album covers alongside track information.
-- 📺 **OBS Integration** — Use Spinning Music as a Browser Source in OBS Studio.
-- 🪟 **Standalone Widget** — Enjoy your visualizer independently.
+- 🪟 **Widget Mode** — Access a standalone version of the visualizer using `/widget` in the URL.
+- 📺 **OBS Integration** — Use the widget as a Browser Source in OBS Studio.
+- 🎵 **Real-Time Updates** — Keep track of what's currently playing.
+
+## 🪟 Widget Mode
+
+Spinning Music includes a dedicated widget that allows you to display your currently playing music independently.
+
+To access it, simply add `/widget` to the end of the widget URL.
+
+No complicated setup required!
+
+### 📺 OBS Studio
+
+Want to show your currently playing music on stream?
+
+1. Open OBS Studio.
+2. Add a new **Browser Source**.
+3. Enter your Spinning Music widget URL, including `/widget`.
+4. Adjust the dimensions to fit your layout.
+
+Your currently playing track can now appear directly on your stream!
 
 ## 💻 Compatibility
 
 | Operating System | Support |
-| :--------------- | :-----: |
-| Windows 10       |   idk   |
+|:-----------------|:-------:|
 | Windows 11       |    ✅    |
+| Windows 10       |    ❔    |
 | macOS            |    ❌    |
 | Linux            |    ❌    |
 
@@ -39,18 +71,27 @@ Whether you're listening through Spotify, YouTube Music, TIDAL, Lyra, or any oth
 
 ## 📥 Installation
 
-1. Visit the [Releases](../../releases) page.
-2. Download the latest version.
+1. Visit the [Releases](https://github.com/zehh27-cmyk/spinning-music/releases) page.
+2. Download the latest available version.
 3. Run the installer.
-4. Launch Spinning Music and start playing your favourite music!
+4. Launch Spinning Music.
+5. Play your favourite music and enjoy!
 
-## 📺 OBS Studio Integration
+## ⚙️ How It Works
 
-Spinning Music supports OBS Studio integration, allowing you to display your currently playing music during streams and recordings.
+Spinning Music uses Windows Media Session information to detect currently playing media and retrieve available track metadata.
 
-## 🛠️ Technology
+Compatibility depends on whether the music player exposes its media information through Windows.
 
-Spinning Music uses Windows Media Session information to detect currently playing media and retrieve track metadata.
+## 📌 Project Status
+
+**Current Version: 0.2 Beta**
+
+Spinning Music is currently in beta development.
+
+Features, compatibility and availability may change as the project evolves.
+
+Feedback and suggestions are always welcome!
 
 ## 📄 License
 
@@ -58,8 +99,10 @@ License information coming soon.
 
 ---
 
-\<p align="center">
-&#x20; Made with ♡ for music lovers.
-&#x20; \<br>\<br>
-&#x20; \<strong>Spinning Music\</strong>
-\</p>
+<p align="center">
+  Made with ♡ for music lovers.
+  <br><br>
+  <strong>Spinning Music</strong>
+  <br>
+  <sub>Your music. One visualizer.</sub>
+</p>
